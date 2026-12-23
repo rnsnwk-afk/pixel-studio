@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Пикс — пиксельный редактор</title>
+<meta name="claude:search" content="Пиксельный редактор в браузере: рисование по клеткам от 8×8 до 64×64, анимация по кадрам с просвечиванием прошлого, зеркало, заливка, фигуры, восемь палитр. Превращает фото в пиксели. Сохраняет GIF, PNG и ленту кадров, все рисунки хранятся в браузере.">
+<meta name="description" content="Рисуйте по клеткам, оживляйте по кадрам, сохраняйте в GIF. Зеркало, палитры, фото в пиксели, готовые рисунки.">
+<meta property="og:title" content="Пикс — пиксельный редактор">
+<meta property="og:description" content="Рисуйте по клеткам, оживляйте по кадрам, сохраняйте в GIF. Зеркало, палитры, фото в пиксели, готовые рисунки.">
+<meta name="theme-color" content="#c3d2ff">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Press+Start+2P&display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main class="view">
+<canvas class="sheet" aria-label="Лист: рисуйте пальцем или мышью, двумя пальцами приближайте"></canvas>
+<header class="top"><h1>Пикс</h1>
+<button type="button" class="ib" id="undo" data-icon="undo" aria-label="Отменить" disabled></button>
+<button type="button" class="ib" id="redo" data-icon="redo" aria-label="Повторить" disabled></button>
+<button type="button" class="ib" id="mine" data-icon="grid" aria-label="Мои рисунки"></button></header>
+<p class="hint">Рисуйте прямо по клеткам</p>
+<div class="gap"></div>
+<div class="tools" role="group" aria-label="Инструменты"></div>
+<div class="colors"><label class="ink"><input type="color" aria-label="Изменить выбранный цвет"></label><div class="swatches" role="group" aria-label="Цвета"></div></div>
+<div class="reel"><button type="button" id="play" aria-label="Проиграть"><canvas></canvas></button><ol class="frames" aria-label="Кадры"></ol><button type="button" id="add" data-icon="plus" aria-label="Добавить копию кадра"></button></div>
+</main>
+<aside class="panel" aria-label="Настройки"></aside>
+<dialog id="works" aria-label="Мои рисунки"><div class="dh"><h2>Мои рисунки</h2><button type="button" class="ib" data-close data-icon="close" aria-label="Закрыть"></button></div><div class="box"><section><h3>Новый лист</h3><div class="news"></div></section><button type="button" class="btn" id="import" data-icon="image">Фото в пиксели</button><ul class="gallery"></ul><section><h3>Готовые рисунки</h3><div class="ready"></div></section></div></dialog>
+<dialog id="photo" aria-label="Фото в пиксели"><div class="dh"><h2>Фото в пиксели</h2><button type="button" class="ib" data-close data-icon="close" aria-label="Закрыть"></button></div><div class="box"><canvas></canvas><div class="knobs"></div><button type="button" class="btn main" id="done">Открыть в редакторе</button></div></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

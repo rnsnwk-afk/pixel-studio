@@ -1,0 +1,18 @@
+{
+  "name": "Пикс — пиксельный редактор",
+  "short_name": "Пикс",
+  "description": "Рисуйте по клеткам, оживляйте по кадрам, сохраняйте в GIF. Зеркало, палитры, фото в пиксели, готовые рисунки.",
+  "lang": "ru",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#c3d2ff",
+  "theme_color": "#c3d2ff",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
